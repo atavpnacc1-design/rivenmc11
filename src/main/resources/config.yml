@@ -1,0 +1,4 @@
+price-multiplier: 5.0
+auto-restart-after-reload: true
+backup-before-rebuild: true
+restart-delay-ticks: 40
