@@ -1,0 +1,17 @@
+name: RivenTool
+version: 1.0.0
+main: com.rivenmc.tool.RivenToolPlugin
+api-version: '1.21'
+author: RivenMC
+description: Tum eklentileri yedekler, sifirdan kurar, fiyatlari 5x yapar ve sunucuyu yeniden baslatir.
+
+commands:
+  rivenreload:
+    description: Tum eklentileri yedekler, sifirdan olusturur ve 5x fiyat uygular
+    usage: /<command>
+    permission: riventool.admin
+
+permissions:
+  riventool.admin:
+    description: rivenreload komutunu kullanma yetkisi
+    default: op
